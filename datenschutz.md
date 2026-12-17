@@ -1,6 +1,6 @@
 # Datenschutzerklärung MotorReserve
 
-Stand: 11.12.2026
+Stand: 17.12.2026
 
 
 ## 1. Wer ist verantwortlich?
@@ -22,11 +22,15 @@ markus.gausteter2@gmail.com
 
 Du kannst in der App unter anderem eintragen: Fahrzeugdaten (z. B. Marke, Modell,
 Fahrgestellnummer, Kennzeichen, Kilometerstände), Scheckheft-Einträge, Termine, Kosten,
-Schätzwerte sowie Fotos und Dokumente (z. B. Rechnungen).
+Schätzwerte, Fahrten, Versicherungsdaten (z. B. Versicherer, Polizze, Prämie) sowie Fotos und
+Dokumente (z. B. Rechnungen).
 
 Diese Daten werden **ausschließlich lokal auf deinem iPhone** gespeichert, im geschützten
 Bereich der App. iOS verschlüsselt den Speicher des Geräts. Wir haben keinen Zugriff darauf.
 Löschst du die App, werden diese Daten von iOS mit entfernt.
+
+**Texterkennung auf dem Gerät:** Liest die App Angaben aus dem Foto eines Belegs, geschieht das mit der
+Texterkennung von iOS (Apple Vision) **auf dem iPhone selbst**. Das Foto wird dafür nicht hochgeladen.
 
 ## 4. Berechtigungen auf dem iPhone
 
@@ -40,6 +44,8 @@ sie jederzeit in den iOS-Einstellungen ändern.
   **auf dem Gerät** geplant; es wird keine Push-Kennung erzeugt und nichts an einen Server
   gesendet. Der Text auf dem Sperrbildschirm enthält nur Termin, Fahrzeugmodell und Fälligkeit –
   kein Kennzeichen, keine Fahrgestellnummer, keine Beträge.
+- **Face ID / Code (App-Sperre, freiwillig):** Die Prüfung übernimmt iOS. Die App erfährt nur, ob sie
+  erfolgreich war – sie erhält keine Gesichtsdaten und keinen Code.
 
 **Standort in Fotos:** Fotos können Ortsangaben enthalten, die die Kamera gespeichert hat. Die
 App verändert die Fotos nicht und wertet diese Angaben nicht aus. Sie bleiben auf deinem iPhone
@@ -63,7 +69,14 @@ Ist auf deinem iPhone die iCloud-Gerätesicherung eingeschaltet, sind die Daten 
 enthalten. Diese Sicherung wird von Apple durchgeführt; es gelten die Datenschutzbestimmungen von
 Apple. Ende-zu-Ende-verschlüsselt ist sie nur mit dem „Erweiterten Datenschutz“ von Apple.
 
-## 7. Testphase: TestFlight von Apple
+## 7. Kauf von MotorReserve Premium
+
+Das Jahresabo „MotorReserve Premium“ kaufst du über den **App Store von Apple**. Apple wickelt Zahlung
+und Abo-Verwaltung in eigener Verantwortung ab (Datenschutzrichtlinie von Apple). Wir erhalten dabei
+**keine Zahlungsdaten** und keinen Namen. Die App fragt auf dem Gerät nur ab, ob ein gültiges Abo
+besteht. Von Apple bekommen wir zusammengefasste Verkaufszahlen ohne Bezug zu deinen Fahrzeugdaten.
+
+## 8. Testphase: TestFlight von Apple
 
 Die Testversion wird über **TestFlight**, ein Programm von Apple, verteilt. Dabei verarbeitet
 Apple Daten in eigener Verantwortung (Datenschutzrichtlinie von Apple). Uns als Entwickler stellt
@@ -83,12 +96,12 @@ Wir verwenden diese Angaben nur, um die Testversion zu verteilen, Fehler zu behe
 zu verbessern (Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO – Teilnahme am Test, bzw. lit. f –
 berechtigtes Interesse an einer funktionierenden App). Wir speichern sie bis zum Ende der Testphase.
 
-## 8. Kontakt per E-Mail
+## 9. Kontakt per E-Mail
 
 Wenn du uns schreibst, verwenden wir deine Angaben nur, um deine Anfrage zu beantworten
 (Art. 6 Abs. 1 lit. b bzw. f DSGVO), und löschen sie, wenn sie nicht mehr nötig sind.
 
-## 9. Deine Rechte
+## 10. Deine Rechte
 
 Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung,
 Datenübertragbarkeit und Widerspruch (Art. 15 bis 21 DSGVO). Wende dich dafür an die oben
@@ -97,7 +110,7 @@ genannte E-Mail-Adresse.
 Du kannst dich außerdem bei einer Aufsichtsbehörde beschweren, in Österreich bei der
 **Datenschutzbehörde** (www.dsb.gv.at).
 
-## 10. Änderungen
+## 11. Änderungen
 
 Wir passen diese Datenschutzerklärung an, wenn sich die App ändert – insbesondere, bevor
 irgendeine Funktion Daten vom Gerät senden würde. Solche Funktionen gibt es nur mit deiner
